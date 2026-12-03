@@ -1,0 +1,10 @@
+total_score=87
+userAge=19
+SysStatus="Inactive"
+MAX=4
+_id=1967
+print(total_score)
+print(userAge)
+print(SysStatus)
+print(MAX)
+print(_id)

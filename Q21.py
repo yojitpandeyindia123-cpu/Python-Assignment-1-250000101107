@@ -1,0 +1,10 @@
+x=12
+y=12.5
+c=2+3j
+s="SAregama"
+b=True
+print("Value:",x,"Type",type(x))
+print("Value:",y,"Type",type(y))
+print("Value:",c,"Type",type(c))
+print("Value:",s,"Type",type(s))
+print("Value:",b,"Type",type(b))
